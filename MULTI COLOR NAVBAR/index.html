@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    <style>
+        :root {
+            --defcolor: #d681e3;
+            --primary-color: #c05757;
+            --secondary-color: #9bc07b;
+            --tertiary-color: #7ac4d3;
+
+        }
+
+        .container {
+            text-align: center;
+            background-color: #bcabab;
+            padding: 0px 30px;
+        }
+
+        ul li {
+            border: 2px solid black;
+            font-size: 15px;
+
+            list-style-type: none;
+            padding: 2px 4px;
+            display: inline-block;
+
+        }
+
+        ul li:first-child {
+            background-color: var(--primary-color);
+        }
+
+        ul li:nth-child(2) {
+            background-color: var(--secondary-color);
+        }
+
+        ul li:nth-child(3) {
+            background-color: var(--tertiary-color);
+        }
+
+        ul li:nth-child(4) {
+            background-color: var(--defcolor);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <ul>
+            <li>Home</li>
+            <li>About</li>
+            <li>Contact</li>
+            <li>Help</li>
+        </ul>
+    </div>
+</body>
+
+</html>
